@@ -14,6 +14,12 @@ _EmbeddedChat is a full-stack React component designed to integrate Rocket.Chat 
 </a>
 </div>
 
+
+## Tech Stack
+
+- **Languages**: JavaScript, TypeScript, HTML, CSS
+- **Frameworks & Libraries**: React, Docker
+
 ## Try It Out 🚀
 
 Explore our project in action! It's live for a sneak peek and testing at: https://rocketchat.github.io/EmbeddedChat/
